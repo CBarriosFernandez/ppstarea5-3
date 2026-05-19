@@ -2,3 +2,7 @@
 2. Control de acceso
 3. Protección de datos
 4. Monitorización
+5. Copias de seguridad y recuperación
+6. Gestión de vulnerabilidades y parches
+7. Seguridad en el desarrollo
+8. Cumplimiento normativo
