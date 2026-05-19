@@ -1,0 +1,15 @@
+AUTENTICACIÓN - MEDIDAS DE SEGURIDAD
+====================================
+1. Autenticación Multifactor (MFA)
+  - Implementación de 2FA con TOTP (Google Authenticator)
+  - Códigos de respaldo para recuperación de cuenta
+  - Tokens de sesión con expiración automática
+2. Políticas de entrada
+  - Mínimo 12 caracteres
+  - Combinación de mayúsculas, minúsculas, números y simbolos
+  - Validación contra listas de contraseñas vulnerables
+  - Rotación cada 90 días
+3. Protección contra Fuerza Bruta
+  - Bloqueo tras 5 intentos fallidos (15 minutos)
+  - CAPTCHA en formularios de login
+  - Rate limiting por IP y usuario

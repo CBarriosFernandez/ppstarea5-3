@@ -1,0 +1,5 @@
+CIFRADO - MEDIDAS DE SEGURIDAD
+==============================
+1. Cifrado en Tránsito
+2. Cifrado en Reposo
+3. Gestión de claves

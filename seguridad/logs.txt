@@ -1,0 +1,5 @@
+LOGS Y MONITORIZACIÓN - MEDIDAS DE SEGURIDAD
+============================================
+1. Registro de Eventos
+2. Centralización y Análisis
+3. Detección de intrusiones
