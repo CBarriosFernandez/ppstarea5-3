@@ -7,4 +7,5 @@
 7. Seguridad en el desarrollo
 8. Cumplimiento normativo
 
-Contenido desde MASTER:Versión base del índice
+
+Contenido desde MASTER:Versión mejorada del índice

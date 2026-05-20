@@ -1,0 +1,12 @@
+MEDIDAS DE HARDENING DEL SISTEMA
+=================================
+1. Actualizaciones del sistema
+2. Control de acceso
+3. Firewall
+4. Servicios innecesarios
+5. Permisos de archivos
+6. Monitorización
+7. Copias de seguridad
+8. Seguridad de red
+
+
